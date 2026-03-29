@@ -265,11 +265,52 @@ header {
 }
 
 /* Responsividade */
+@media (max-width: 1024px) {
+  .top-bar {
+    padding: 15px;
+  }
+
+  .nav {
+    gap: 15px;
+  }
+
+  .product-details {
+    gap: 30px;
+  }
+
+  .gallery-thumbnails img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .tabs {
+    gap: 20px;
+  }
+}
+
 @media (max-width: 768px) {
   .top-bar {
     flex-direction: column;
     gap: 15px;
     padding: 20px;
+    text-align: center;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .user-options {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .user-options input[type="text"] {
+    width: 100%;
+    max-width: none;
   }
 
   .product-details {
@@ -279,12 +320,14 @@ header {
 
   .product-options {
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    gap: 10px;
   }
 
-  .nav {
-    flex-wrap: wrap;
-    justify-content: center;
+  .product-options select,
+  .product-options input[type="number"] {
+    max-width: none;
+    width: 100%;
   }
 
   .buttons {
@@ -292,17 +335,31 @@ header {
     gap: 10px;
   }
 
-  .product-gallery img,
-  .product-info {
-    max-width: 100%;
+  .gallery-thumbnails {
+    justify-content: center;
+  }
+
+  .gallery-thumbnails img {
+    width: 40px;
+    height: 40px;
   }
 
   .tabs {
-    padding: 10px 0;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
   }
 
   .tabs li {
-    display: flex;
+    font-size: 0.9rem;
+  }
+
+  .product-info h2 {
+    font-size: 2rem;
+  }
+
+  .price {
+    font-size: 1.8rem;
   }
 }
 
@@ -316,10 +373,39 @@ header {
   }
 
   .product-info h2 {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
 
   .price {
     font-size: 1.5rem;
+  }
+
+  .rating {
+    font-size: 1rem;
+  }
+
+  .product-description {
+    font-size: 0.9rem;
+  }
+
+  .gallery-thumbnails img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .tabs {
+    gap: 10px;
+  }
+
+  .tabs li {
+    font-size: 0.8rem;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  .product-specs {
+    padding: 15px;
   }
 }
